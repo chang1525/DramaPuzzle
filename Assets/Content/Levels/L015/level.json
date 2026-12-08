@@ -1,0 +1,264 @@
+{
+  "schemaVersion": "drama-level-runtime-2.3",
+  "level": {
+    "id": "L015",
+    "number": 15,
+    "version": "2.3",
+    "dramaHook": "A UFO snatched an idol in the middle of the concert!"
+  },
+  "scene": {
+    "backgroundAssetId": "BG01",
+    "coordinateSpace": {
+      "width": 1080,
+      "height": 1610,
+      "anchor": "CENTER_CENTER"
+    }
+  },
+  "characters": [
+    {
+      "id": "M01",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 530,
+        "y": 870
+      },
+      "assets": {
+        "initial": "M01_TRAY"
+      }
+    },
+    {
+      "id": "M02",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 732,
+        "y": 870
+      },
+      "assets": {
+        "initial": "M02_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M02",
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "M02_R01",
+              "duration": 0.8
+            }
+          ],
+          "endAssetId": "M02_R01"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 352,
+        "y": 870
+      },
+      "assets": {
+        "initial": "M03_TRAY"
+      }
+    },
+    {
+      "id": "M04",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 925,
+        "y": 870
+      },
+      "assets": {
+        "initial": "M04_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "M04_R01",
+              "duration": 0.85
+            }
+          ],
+          "endAssetId": "M04_R01"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "type": "MOVABLE",
+      "namePool": "NEUTRAL",
+      "correctPosition": {
+        "x": 850,
+        "y": 352
+      },
+      "assets": {
+        "initial": "M06_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "M06_R01",
+              "duration": 0.75
+            }
+          ],
+          "endAssetId": "M06_R01"
+        },
+        {
+          "whenPlaced": [
+            "M02",
+            "M04",
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "M06_R02",
+              "duration": 0.85
+            }
+          ],
+          "endAssetId": "M06_R02"
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 170,
+        "y": 870
+      },
+      "assets": {
+        "initial": "M07_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M07"
+          ],
+          "steps": [
+            {
+              "assetId": "M07_R01",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "M07_R01"
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 267.158,
+        "y": 277.89
+      },
+      "assets": {
+        "initial": "M08_TRAY"
+      }
+    },
+    {
+      "id": "M09",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 532.421,
+        "y": 1331.376
+      },
+      "assets": {
+        "initial": "M09_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M09"
+          ],
+          "steps": [
+            {
+              "assetId": "M09_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M09_R01"
+        }
+      ]
+    }
+  ],
+  "clues": [
+    {
+      "id": "CL01",
+      "parentId": null,
+      "text": "The green creature was operating the UFO.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M06"
+      ]
+    },
+    {
+      "id": "CL02",
+      "parentId": null,
+      "text": "{M07}, the group's guitarist, left his guitar beside his spot.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M07"
+      ]
+    },
+    {
+      "id": "CL03",
+      "parentId": null,
+      "text": "Twins {M02} and {M04} stood on the two gold stars.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M02",
+        "M04"
+      ]
+    },
+    {
+      "id": "CL04",
+      "parentId": null,
+      "text": "{M01} stood beside both {M03} and {M02}.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M01",
+        "M03",
+        "M02"
+      ]
+    },
+    {
+      "id": "CL05",
+      "parentId": null,
+      "text": "{M08} saw the UFO abduction through a security monitor.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M08"
+      ]
+    }
+  ],
+  "dramaReveal": {
+    "text": "The alien was {M02}'s biggest fan... but snatched {M04} by mistake!",
+    "parentClueId": null,
+    "revealWhenPlaced": [
+      "M02",
+      "M04",
+      "M06"
+    ]
+  },
+  "ending": {
+    "imageAssetId": "ENDING01",
+    "endingText": "{M06} came for {M02}... but abducted {M04}!",
+    "cta": "RESCUE HIM!"
+  }
+}

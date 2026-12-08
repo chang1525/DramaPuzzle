@@ -1,0 +1,10 @@
+{
+    "name": "DramaPuzzle.Tests.EditMode",
+    "rootNamespace": "DramaPuzzle.Tests",
+    "references": ["DramaPuzzle.Core", "DramaPuzzle.Game", "DramaPuzzle.Editor", "UnityEngine.TestRunner", "UnityEditor.TestRunner", "Unity.TextMeshPro", "UnityEngine.UI"],
+    "includePlatforms": ["Editor"],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

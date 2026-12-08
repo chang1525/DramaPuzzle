@@ -73,3 +73,13 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Files over GitHub's 100MB limit
+/Assets/Firebase/Plugins/x86_64/FirebaseCppApp-12_8_0.bundle
+/Assets/Firebase/Plugins/x86_64/FirebaseCppApp-12_8_0.so
+
+# Firebase config (contains API key)
+google-services.json
+google-services-desktop.json
+google-services.xml
+GoogleService-Info.plist

@@ -1,0 +1,38 @@
+{
+  "friendlyName": "Figma 1080 x 2340",
+  "version": 1,
+  "screens": [
+    {
+      "width": 1080,
+      "height": 2340,
+      "navigationBarHeight": 0,
+      "dpi": 440,
+      "presentation": {
+        "overlayPath": "FigmaPreviewOverlay.png",
+        "borderSize": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 0
+        }
+      },
+      "orientations": [
+        {
+          "orientation": 1,
+          "safeArea": {
+            "serializedVersion": "2",
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 2340
+          },
+          "cutouts": []
+        }
+      ]
+    }
+  ],
+  "systemInfo": {
+    "deviceType": 1,
+    "operatingSystem": "Android"
+  }
+}

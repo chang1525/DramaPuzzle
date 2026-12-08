@@ -1,0 +1,401 @@
+{
+  "schemaVersion": "drama-level-runtime-2.3",
+  "level": {
+    "id": "L014",
+    "number": 14,
+    "version": "1.3",
+    "dramaHook": "The shop's money for wages is gone. {M01} is blamed. Who took it?"
+  },
+  "scene": {
+    "backgroundAssetId": "BG01",
+    "coordinateSpace": {
+      "width": 1080,
+      "height": 1610,
+      "anchor": "CENTER_CENTER"
+    }
+  },
+  "characters": [
+    {
+      "id": "M01",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 188.034,
+        "y": 879.492
+      },
+      "assets": {
+        "initial": "M01_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01"
+          ],
+          "steps": [
+            {
+              "assetId": "M01_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M01_R01"
+        },
+        {
+          "whenPlaced": [
+            "M08"
+          ],
+          "steps": [
+            {
+              "assetId": "M01_R02",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M01_R02"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 890.147,
+        "y": 875.854
+      },
+      "assets": {
+        "initial": "M02_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M02",
+            "M01"
+          ],
+          "steps": [
+            {
+              "assetId": "M02_R02",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M02_R02"
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 702.796,
+        "y": 868.578
+      },
+      "assets": {
+        "initial": "M04_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "M04_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M04_R01"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 366.291,
+        "y": 877.673
+      },
+      "assets": {
+        "initial": "M05_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M05"
+          ],
+          "steps": [
+            {
+              "assetId": "M05_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M05_R01"
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 117.095,
+        "y": 350.649
+      },
+      "assets": {
+        "initial": "M08_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M08"
+          ],
+          "steps": [
+            {
+              "assetId": "M08_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M08_R01"
+        }
+      ]
+    },
+    {
+      "id": "M09",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 564.556,
+        "y": 280.374
+      },
+      "assets": {
+        "initial": "M09_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M09",
+            "M10"
+          ],
+          "steps": [
+            {
+              "assetId": "M09_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M09_R01"
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 320.817,
+        "y": 264.686
+      },
+      "assets": {
+        "initial": "M10_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M10"
+          ],
+          "steps": [
+            {
+              "assetId": "M10_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M10_R01"
+        }
+      ]
+    },
+    {
+      "id": "M11",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 782.83,
+        "y": 264.686
+      },
+      "assets": {
+        "initial": "M11_TRAY"
+      }
+    },
+    {
+      "id": "M12",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 133.465,
+        "y": 1228.731
+      },
+      "assets": {
+        "initial": "M12_TRAY"
+      }
+    },
+    {
+      "id": "M13",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 936.126,
+        "y": 1238.692
+      },
+      "assets": {
+        "initial": "M13_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M13"
+          ],
+          "steps": [
+            {
+              "assetId": "M13_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M13_R01"
+        }
+      ]
+    },
+    {
+      "id": "M14",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 784.042,
+        "y": 1243.459
+      },
+      "assets": {
+        "initial": "M14_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M08",
+            "M14"
+          ],
+          "steps": [
+            {
+              "assetId": "M14_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M14_R01"
+        }
+      ]
+    }
+  ],
+  "clues": [
+    {
+      "id": "CL01",
+      "parentId": null,
+      "text": "{M02} takes shop owner {M01} to court because the workers' pay is missing.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M01",
+        "M02"
+      ]
+    },
+    {
+      "id": "CL02",
+      "parentId": null,
+      "text": "The two lawyers argue loudly from the seats next to the aisle. The lawyer with silver-framed glasses says, “She didn't steal the money!”",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M04",
+        "M05"
+      ]
+    },
+    {
+      "id": "CL03",
+      "parentId": null,
+      "text": "The male lawyer buried under a mountain of case files fights for {M02}'s unpaid wages.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M04",
+        "M05"
+      ]
+    },
+    {
+      "id": "CL03.1",
+      "parentId": "CL03",
+      "text": "{M05} calls a shop worker to the witness stand, hoping to prove {M01} is innocent.",
+      "startState": "LOCKED",
+      "completeWhenPlaced": [
+        "M05",
+        "M08"
+      ]
+    },
+    {
+      "id": "CL04",
+      "parentId": null,
+      "text": "The oldest man among the three judges presides over the trial.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M09"
+      ]
+    },
+    {
+      "id": "CL04.1",
+      "parentId": "CL04",
+      "text": "The head judge leans toward {M10}, who sits closest to the witness stand.",
+      "startState": "LOCKED",
+      "completeWhenPlaced": [
+        "M10"
+      ]
+    },
+    {
+      "id": "CL04.1.1",
+      "parentId": "CL04.1",
+      "text": "{M10} sees {M01}'s son sweating in the audience.",
+      "startState": "LOCKED",
+      "completeWhenPlaced": [
+        "M14"
+      ]
+    },
+    {
+      "id": "CL05",
+      "parentId": null,
+      "text": "The worker with curly hair wants her missing pay. She sits at the far left of the front row.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M12"
+      ]
+    },
+    {
+      "id": "CL06",
+      "parentId": null,
+      "text": "The gift is next to {M13}. ",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M13"
+      ]
+    }
+  ],
+  "dramaReveal": {
+    "text": "{M08}: “I... I saw a young man take the money. He looked like {M01}'s son... I think. Please don't be mad, {M01}!”",
+    "parentClueId": null,
+    "revealWhenPlaced": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M14"
+    ]
+  },
+  "ending": {
+    "imageAssetId": "ENDING01",
+    "endingText": "{M01} turns to her son. {M14} looks away, sweating!",
+    "cta": "KICK HIM OUT"
+  }
+}

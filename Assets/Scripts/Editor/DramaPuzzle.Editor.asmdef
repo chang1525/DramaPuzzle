@@ -1,0 +1,7 @@
+{
+    "name": "DramaPuzzle.Editor",
+    "rootNamespace": "DramaPuzzle.EditorTools",
+    "references": ["DramaPuzzle.Core", "DramaPuzzle.Game", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}

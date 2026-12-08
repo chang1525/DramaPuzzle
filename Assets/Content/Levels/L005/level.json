@@ -1,0 +1,395 @@
+{
+  "schemaVersion": "drama-level-runtime-2.3",
+  "level": {
+    "id": "L005",
+    "number": 5,
+    "version": "2.0",
+    "dramaHook": "The dead are having their annual graveyard reunion!"
+  },
+  "scene": {
+    "backgroundAssetId": "BG01",
+    "coordinateSpace": {
+      "width": 1080,
+      "height": 1610,
+      "anchor": "CENTER_CENTER"
+    }
+  },
+  "characters": [
+    {
+      "id": "M01",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 535,
+        "y": 825
+      },
+      "assets": {
+        "initial": "M01_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01"
+          ],
+          "steps": [
+            {
+              "assetId": "M01_R01",
+              "duration": 0.65
+            }
+          ],
+          "endAssetId": "M01_R01"
+        },
+        {
+          "whenPlaced": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "M01_R02",
+              "duration": 0.9
+            }
+          ],
+          "endAssetId": "M01_R02"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 610,
+        "y": 460
+      },
+      "assets": {
+        "initial": "M02_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M02",
+            "M03"
+          ],
+          "steps": [
+            {
+              "assetId": "M02_R01",
+              "duration": 0.75
+            }
+          ],
+          "endAssetId": "M02_R01"
+        },
+        {
+          "whenPlaced": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "M02_R02",
+              "duration": 0.9
+            }
+          ],
+          "endAssetId": "M02_R02"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 780,
+        "y": 460
+      },
+      "assets": {
+        "initial": "M03_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M02",
+            "M03"
+          ],
+          "steps": [
+            {
+              "assetId": "M03_R01",
+              "duration": 0.75
+            }
+          ],
+          "endAssetId": "M03_R01"
+        },
+        {
+          "whenPlaced": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "M03_R02",
+              "duration": 0.9
+            }
+          ],
+          "endAssetId": "M03_R02"
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 265,
+        "y": 460
+      },
+      "assets": {
+        "initial": "M04_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "M04_R01",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "M04_R01"
+        },
+        {
+          "whenPlaced": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "M04_R02",
+              "duration": 0.9
+            }
+          ],
+          "endAssetId": "M04_R02"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 265,
+        "y": 1195
+      },
+      "assets": {
+        "initial": "M05_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "M05_R01",
+              "duration": 0.9
+            }
+          ],
+          "endAssetId": "M05_R01"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 780,
+        "y": 1195
+      },
+      "assets": {
+        "initial": "M06_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "M06_R01",
+              "duration": 0.9
+            }
+          ],
+          "endAssetId": "M06_R01"
+        }
+      ]
+    },
+    {
+      "id": "F01",
+      "type": "FIXED",
+      "namePool": "MALE",
+      "position": {
+        "x": 265,
+        "y": 825
+      },
+      "assets": {
+        "initial": "F01_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "F01_R01",
+              "duration": 0.9
+            }
+          ],
+          "endAssetId": "F01_R01"
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "type": "FIXED",
+      "namePool": "MALE",
+      "position": {
+        "x": 780,
+        "y": 825
+      },
+      "assets": {
+        "initial": "F02_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M02",
+            "M03"
+          ],
+          "steps": [
+            {
+              "assetId": "F02_R01",
+              "duration": 0.75
+            }
+          ],
+          "endAssetId": "F02_R01"
+        },
+        {
+          "whenPlaced": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "F02_R02",
+              "duration": 0.9
+            }
+          ],
+          "endAssetId": "F02_R02"
+        }
+      ]
+    }
+  ],
+  "clues": [
+    {
+      "id": "CL01",
+      "parentId": null,
+      "text": "Even after death, {M01} still demanded the grave in the very center.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M01"
+      ]
+    },
+    {
+      "id": "CL02",
+      "parentId": null,
+      "text": "{M02} and {M03} vowed to stay together forever, even in their graves.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M02",
+        "M03"
+      ]
+    },
+    {
+      "id": "CL03",
+      "parentId": null,
+      "text": "Their little boy refused to rest anywhere but right below Dad.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M03"
+      ]
+    },
+    {
+      "id": "CL04",
+      "parentId": null,
+      "text": "Even dead, {M04} refused to be buried without her ring light.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M04"
+      ]
+    },
+    {
+      "id": "CL05",
+      "parentId": null,
+      "text": "Overtime killed {M05}. His boss still dumped paperwork on his grave!",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M05"
+      ]
+    }
+  ],
+  "dramaReveal": {
+    "text": "WAIT... {M06} IS STILL ALIVE?!",
+    "parentClueId": null,
+    "revealWhenPlaced": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06"
+    ]
+  },
+  "ending": {
+    "imageAssetId": "ENDING01",
+    "endingText": "He wasn't a zombie, just a guy in a Halloween costume.",
+    "cta": "FRESH MEAT"
+  }
+}

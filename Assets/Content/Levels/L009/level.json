@@ -1,0 +1,297 @@
+{
+  "schemaVersion": "drama-level-runtime-2.3",
+  "level": {
+    "id": "L009",
+    "number": 9,
+    "version": "1.1",
+    "dramaHook": "Who is {M05}'s ex?"
+  },
+  "scene": {
+    "backgroundAssetId": "BG01",
+    "coordinateSpace": {
+      "width": 1080,
+      "height": 1610,
+      "anchor": "CENTER_CENTER"
+    }
+  },
+  "characters": [
+    {
+      "id": "M01",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 235.856,
+        "y": 802.689
+      },
+      "assets": {
+        "initial": "M01_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M05"
+          ],
+          "steps": [
+            {
+              "assetId": "M01_R02",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M01_R02"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 603.786,
+        "y": 1347.656
+      },
+      "assets": {
+        "initial": "M02_TRAY"
+      }
+    },
+    {
+      "id": "M03",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 957.406,
+        "y": 906.737
+      },
+      "assets": {
+        "initial": "M03_TRAY"
+      }
+    },
+    {
+      "id": "M04",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 299.032,
+        "y": 1196.71
+      },
+      "assets": {
+        "initial": "M04_TRAY"
+      }
+    },
+    {
+      "id": "M05",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 299.825,
+        "y": 578.313
+      },
+      "assets": {
+        "initial": "M05_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M05"
+          ],
+          "steps": [
+            {
+              "assetId": "M05_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M05_R01"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 956.699,
+        "y": 1354.221
+      },
+      "assets": {
+        "initial": "M06_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "M06_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M06_R01"
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 622.724,
+        "y": 577.598
+      },
+      "assets": {
+        "initial": "M07_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M05",
+            "M07"
+          ],
+          "steps": [
+            {
+              "assetId": "M07_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M07_R01"
+        }
+      ]
+    },
+    {
+      "id": "F01",
+      "type": "FIXED",
+      "namePool": "FEMALE",
+      "position": {
+        "x": 718.554,
+        "y": 908.947
+      },
+      "assets": {
+        "initial": "F01_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M03"
+          ],
+          "steps": [
+            {
+              "assetId": "F01_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "F01_R01"
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "type": "FIXED",
+      "namePool": "FEMALE",
+      "position": {
+        "x": 459.174,
+        "y": 567.345
+      },
+      "assets": {
+        "initial": "F02_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M05",
+            "M07"
+          ],
+          "steps": [
+            {
+              "assetId": "F02_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "F02_R01"
+        }
+      ]
+    }
+  ],
+  "clues": [
+    {
+      "id": "CL01",
+      "parentId": null,
+      "text": "{M02} has always loved sweet treats, especially on hot days.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M02"
+      ]
+    },
+    {
+      "id": "CL02",
+      "parentId": null,
+      "text": "{M06} is the ice cream seller standing behind his cart.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M06"
+      ]
+    },
+    {
+      "id": "CL03",
+      "parentId": null,
+      "text": "The youngest person on the beach is busy building a little castle.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M04"
+      ]
+    },
+    {
+      "id": "CL04",
+      "parentId": null,
+      "text": "{M03} is relaxing in the beach chair beside his wife, {F01}.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M03"
+      ]
+    },
+    {
+      "id": "CL05",
+      "parentId": null,
+      "text": "{M05} and {M07} are standing on opposite sides of {F02}.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M05",
+        "M07"
+      ]
+    },
+    {
+      "id": "CL06",
+      "parentId": null,
+      "text": "{M01} asks {M05} to fix her camera by the little table, but it works fine.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M01"
+      ]
+    },
+    {
+      "id": "CL07",
+      "parentId": null,
+      "text": "Standing to {F02}'s right, {M07} whispers that her boyfriend is looking at another girl.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M07"
+      ]
+    }
+  ],
+  "dramaReveal": {
+    "text": "{M01} is {M05}'s ex! She only pretended her camera was broken to flirt with him.",
+    "parentClueId": null,
+    "revealWhenPlaced": [
+      "M01",
+      "M05",
+      "M07"
+    ]
+  },
+  "ending": {
+    "imageAssetId": "ENDING01",
+    "endingText": "His ex wanted a beach reunion. His girlfriend did not.",
+    "cta": "CALL THEM OUT"
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "schemaVersion": "drama-level-runtime-2.3",
+  "level": {
+    "id": "L003",
+    "number": 3,
+    "version": "1.0",
+    "dramaHook": "Someone kissed the birthday girl's little sister during the party."
+  },
+  "scene": {
+    "backgroundAssetId": "BG01",
+    "coordinateSpace": {
+      "width": 1080,
+      "height": 1610,
+      "anchor": "CENTER_CENTER"
+    }
+  },
+  "characters": [
+    {
+      "id": "M01",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 712.8,
+        "y": 1265.178
+      },
+      "assets": {
+        "initial": "M01_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01"
+          ],
+          "steps": [
+            {
+              "assetId": "M01_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M01_R01"
+        },
+        {
+          "whenPlaced": [
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "M01_R02",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "M01_R02"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 918.947,
+        "y": 746.772
+      },
+      "assets": {
+        "initial": "M02_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M02"
+          ],
+          "steps": [
+            {
+              "assetId": "M02_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M02_R01"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 380.842,
+        "y": 1243.956
+      },
+      "assets": {
+        "initial": "M03_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M03"
+          ],
+          "steps": [
+            {
+              "assetId": "M03_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M03_R01"
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 399.032,
+        "y": 748.288
+      },
+      "assets": {
+        "initial": "M04_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "M04_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M04_R01"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 530.905,
+        "y": 414.81
+      },
+      "assets": {
+        "initial": "M05_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M05"
+          ],
+          "steps": [
+            {
+              "assetId": "M05_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M05_R01"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 900.758,
+        "y": 1280.336
+      },
+      "assets": {
+        "initial": "M06_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "M06_R01",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "M06_R01"
+        }
+      ]
+    },
+    {
+      "id": "F01",
+      "type": "FIXED",
+      "namePool": "FEMALE",
+      "position": {
+        "x": 303.537,
+        "y": 405.715
+      },
+      "assets": {
+        "initial": "F01_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01"
+          ],
+          "steps": [
+            {
+              "assetId": "F01_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "F01_R01"
+        },
+        {
+          "whenPlaced": [
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "F01_R02",
+              "duration": 0.45
+            },
+            {
+              "assetId": "F01_R03",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "F01_R03"
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "type": "FIXED",
+      "namePool": "FEMALE",
+      "position": {
+        "x": 762.821,
+        "y": 399.652
+      },
+      "assets": {
+        "initial": "F02_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M05"
+          ],
+          "steps": [
+            {
+              "assetId": "F02_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "F02_R01"
+        },
+        {
+          "whenPlaced": [
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "F02_R02",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "F02_R02"
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "type": "FIXED",
+      "namePool": "MALE",
+      "position": {
+        "x": 227.747,
+        "y": 1254.567
+      },
+      "assets": {
+        "initial": "F03_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M03"
+          ],
+          "steps": [
+            {
+              "assetId": "F03_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "F03_R01"
+        }
+      ]
+    }
+  ],
+  "clues": [
+    {
+      "id": "CL01",
+      "parentId": null,
+      "text": "{M06} came to the party as {F01}'s boyfriend.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M06"
+      ]
+    },
+    {
+      "id": "CL02",
+      "parentId": null,
+      "text": "{M01} was holding the heart prop in the photo booth",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M01"
+      ]
+    },
+    {
+      "id": "CL03",
+      "parentId": null,
+      "text": "{M02} dropped her cake when she saw what happened.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M02"
+      ]
+    },
+    {
+      "id": "CL04",
+      "parentId": null,
+      "text": "{M03} promised {F03} a karaoke duet.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M03"
+      ]
+    },
+    {
+      "id": "CL05",
+      "parentId": null,
+      "text": "{M04} never goes anywhere without his camera.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M04"
+      ]
+    },
+    {
+      "id": "CL06",
+      "parentId": null,
+      "text": "{M05} always sits between {F01} and {F02}.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M05"
+      ]
+    }
+  ],
+  "dramaReveal": {
+    "text": "The birthday girl's boyfriend was the one kissing her little sister.",
+    "parentClueId": null,
+    "revealWhenPlaced": [
+      "M06"
+    ]
+  },
+  "ending": {
+    "imageAssetId": "ENDING01",
+    "endingText": "Her boyfriend picked the worst possible sister.",
+    "cta": "KICK HIM OUT"
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "schemaVersion": "drama-level-runtime-2.3",
+  "level": {
+    "id": "L006",
+    "number": 6,
+    "version": "2.0",
+    "dramaHook": "Someone sneaked a bite of the birthday cake before the party even started. Who was it?"
+  },
+  "scene": {
+    "backgroundAssetId": "BG01",
+    "coordinateSpace": {
+      "width": 1080,
+      "height": 1610,
+      "anchor": "CENTER_CENTER"
+    }
+  },
+  "characters": [
+    {
+      "id": "M01",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 210,
+        "y": 835
+      },
+      "assets": {
+        "initial": "M01_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M02"
+          ],
+          "steps": [
+            {
+              "assetId": "M01_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M01_R01"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 440,
+        "y": 835
+      },
+      "assets": {
+        "initial": "M02_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M02"
+          ],
+          "steps": [
+            {
+              "assetId": "M02_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M02_R01"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 952,
+        "y": 970
+      },
+      "assets": {
+        "initial": "M03_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M03"
+          ],
+          "steps": [
+            {
+              "assetId": "M03_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M03_R01"
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 703,
+        "y": 970
+      },
+      "assets": {
+        "initial": "M04_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "M04_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M04_R01"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 210,
+        "y": 1442
+      },
+      "assets": {
+        "initial": "M05_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M04",
+            "M05"
+          ],
+          "steps": [
+            {
+              "assetId": "M05_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M05_R01"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 909,
+        "y": 1442
+      },
+      "assets": {
+        "initial": "M06_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "M06_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M06_R01"
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 884,
+        "y": 433
+      },
+      "assets": {
+        "initial": "M07_TRAY"
+      }
+    },
+    {
+      "id": "M08",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 525,
+        "y": 1442
+      },
+      "assets": {
+        "initial": "M08_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M08"
+          ],
+          "steps": [
+            {
+              "assetId": "M08_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M08_R01"
+        }
+      ]
+    }
+  ],
+  "clues": [
+    {
+      "id": "CL01",
+      "parentId": null,
+      "text": "{M01} and {M02} are spending some time together on the two-seat garden swing.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M01",
+        "M02"
+      ]
+    },
+    {
+      "id": "CL02",
+      "parentId": null,
+      "text": "{M04}, the birthday girl hosting the party, rushed to inspect the half-eaten cake. A little blond boy is standing by the stack of paper plates on the opposite side of the table.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M04",
+        "M03"
+      ]
+    },
+    {
+      "id": "CL03",
+      "parentId": null,
+      "text": "While checking on the cake, the birthday girl asked her best friend to take care of the music.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M05"
+      ]
+    },
+    {
+      "id": "CL04",
+      "parentId": null,
+      "text": "{M05} is {M04}'s best friend. The two have been inseparable since childhood.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M05"
+      ]
+    },
+    {
+      "id": "CL05",
+      "parentId": null,
+      "text": "The blonde woman keeps glancing at the birthday presents piled right beside her seat.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M01"
+      ]
+    },
+    {
+      "id": "CL06",
+      "parentId": null,
+      "text": "The little girl with the brightest smile is trying to reach a balloon caught on the fence.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M07"
+      ]
+    },
+    {
+      "id": "CL07",
+      "parentId": null,
+      "text": "{M08} is rummaging through the trash after accidentally throwing away his new toy.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M08"
+      ]
+    }
+  ],
+  "dramaReveal": {
+    "text": "The missing cake was not an accident. {M06} had been hiding by the bushes and eating it all along!",
+    "parentClueId": null,
+    "revealWhenPlaced": [
+      "M06"
+    ]
+  },
+  "ending": {
+    "imageAssetId": "ENDING01",
+    "endingText": "The birthday cake thief was hiding in plain sight!",
+    "cta": "FORGIVE HER"
+  }
+}

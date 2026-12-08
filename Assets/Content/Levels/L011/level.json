@@ -1,0 +1,418 @@
+{
+  "schemaVersion": "drama-level-runtime-2.3",
+  "level": {
+    "id": "L011",
+    "number": 11,
+    "version": "2.0",
+    "dramaHook": "One of the bride's ex-boyfriends has shown up at the wedding!"
+  },
+  "scene": {
+    "backgroundAssetId": "BG01",
+    "coordinateSpace": {
+      "width": 1080,
+      "height": 1610,
+      "anchor": "CENTER_CENTER"
+    }
+  },
+  "characters": [
+    {
+      "id": "M01",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 103.443,
+        "y": 736.417
+      },
+      "assets": {
+        "initial": "M01_TRAY"
+      }
+    },
+    {
+      "id": "M02",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 125.923,
+        "y": 1012.917
+      },
+      "assets": {
+        "initial": "M02_TRAY"
+      }
+    },
+    {
+      "id": "M03",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 735.949,
+        "y": 1321.54
+      },
+      "assets": {
+        "initial": "M03_TRAY"
+      }
+    },
+    {
+      "id": "M04",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 726.442,
+        "y": 1038.328
+      },
+      "assets": {
+        "initial": "M04_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M04",
+            "M07"
+          ],
+          "steps": [
+            {
+              "assetId": "M04_R01",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "M04_R01"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 842.86,
+        "y": 1033.139
+      },
+      "assets": {
+        "initial": "M05_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M05"
+          ],
+          "steps": [
+            {
+              "assetId": "M05_R01",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "M05_R01"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 841.671,
+        "y": 740.062
+      },
+      "assets": {
+        "initial": "M06_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M06",
+            "M07"
+          ],
+          "steps": [
+            {
+              "assetId": "M06_R01",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "M06_R01"
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 969.702,
+        "y": 735.33
+      },
+      "assets": {
+        "initial": "M07_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M04",
+            "M07"
+          ],
+          "steps": [
+            {
+              "assetId": "M07_R01",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "M07_R01"
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 488.463,
+        "y": 1042.354
+      },
+      "assets": {
+        "initial": "M08_TRAY"
+      }
+    },
+    {
+      "id": "M09",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 338.582,
+        "y": 736.417
+      },
+      "assets": {
+        "initial": "M09_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M09"
+          ],
+          "steps": [
+            {
+              "assetId": "M09_R01",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "M09_R01"
+        }
+      ]
+    },
+    {
+      "id": "F01",
+      "type": "FIXED",
+      "namePool": "MALE",
+      "position": {
+        "x": 486.228,
+        "y": 479.4
+      },
+      "assets": {
+        "initial": "F01_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "F01_R01",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "F01_R01"
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "type": "FIXED",
+      "namePool": "FEMALE",
+      "position": {
+        "x": 625.94,
+        "y": 477.965
+      },
+      "assets": {
+        "initial": "F02_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M07"
+          ],
+          "steps": [
+            {
+              "assetId": "F02_R01",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "F02_R01"
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "type": "FIXED",
+      "namePool": "FEMALE",
+      "position": {
+        "x": 209.165,
+        "y": 736.417
+      },
+      "assets": {
+        "initial": "F05_BASE"
+      }
+    },
+    {
+      "id": "F06",
+      "type": "FIXED",
+      "namePool": "FEMALE",
+      "position": {
+        "x": 300.505,
+        "y": 1015.591
+      },
+      "assets": {
+        "initial": "F06_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "F06_R01",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "F06_R01"
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "type": "FIXED",
+      "namePool": "MALE",
+      "position": {
+        "x": 719.544,
+        "y": 743.708
+      },
+      "assets": {
+        "initial": "F07_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M07"
+          ],
+          "steps": [
+            {
+              "assetId": "F07_R01",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "F07_R01"
+        }
+      ]
+    },
+    {
+      "id": "F08",
+      "type": "FIXED",
+      "namePool": "MALE",
+      "position": {
+        "x": 969.702,
+        "y": 1034.977
+      },
+      "assets": {
+        "initial": "F08_R01"
+      }
+    }
+  ],
+  "clues": [
+    {
+      "id": "CL01",
+      "parentId": null,
+      "text": "{F02} saved the entire front-left row for her family.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M01",
+        "M09"
+      ]
+    },
+    {
+      "id": "CL02",
+      "parentId": null,
+      "text": "After walking his daughter down the aisle, {M09} took the aisle seat—ready to escort her back if she changed her mind.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M09"
+      ]
+    },
+    {
+      "id": "CL03",
+      "parentId": null,
+      "text": "{F08} kept whispering terrible pickup lines into {M05}'s ear throughout the vows.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M02",
+        "M05"
+      ]
+    },
+    {
+      "id": "CL04",
+      "parentId": null,
+      "text": "The college girl in red glasses teased the bride's little brother from the seat right behind him.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M02"
+      ]
+    },
+    {
+      "id": "CL05",
+      "parentId": null,
+      "text": "{F02} made {F07} and {M06} babysit her uninvited ex, {M07}, in the front-right row.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M06",
+        "M07"
+      ]
+    },
+    {
+      "id": "CL06",
+      "parentId": null,
+      "text": "After {F07} threatened to kick him out, {M07} moved as far away from him as that row allowed.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M07"
+      ]
+    },
+    {
+      "id": "CL07",
+      "parentId": null,
+      "text": "{M03} was more interested in the flower basket than the wedding vows.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M03"
+      ]
+    },
+    {
+      "id": "CL07.1",
+      "parentId": "CL07",
+      "text": "The hired photographer, {M08}, ignored the newlyweds and aimed his camera at the guests instead.",
+      "startState": "LOCKED",
+      "completeWhenPlaced": [
+        "M08"
+      ]
+    }
+  ],
+  "dramaReveal": {
+    "text": "The bride's ex and the groom's ex are flirting with each other!",
+    "parentClueId": null,
+    "revealWhenPlaced": [
+      "M04",
+      "M07"
+    ]
+  },
+  "ending": {
+    "imageAssetId": "ENDING01",
+    "endingText": "The exes found each other. The wedding found chaos.",
+    "cta": "MATCH THEM UP"
+  }
+}

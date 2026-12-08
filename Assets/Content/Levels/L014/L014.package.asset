@@ -1,0 +1,211 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a09f25dc8d512944580483653fe645e8, type: 3}
+  m_Name: L014.package
+  m_EditorClassIdentifier: DramaPuzzle.Game::DramaPuzzle.Game.Content.LevelPackage
+  levelId: L014
+  difficulty: 2
+  difficultyKnown: 1
+  levelJson: {fileID: 4900000, guid: 996aa78b83f5108429938cf98d996dcb, type: 3}
+  layoutJson: {fileID: 0}
+  background: {fileID: 21300000, guid: 2cab48b9d7ade474ebf341eb4da85543, type: 3}
+  ending: {fileID: 21300000, guid: 8109a41ca59932544862354f811e3eda, type: 3}
+  sprites:
+  - actorId: M01
+    assetId: M01_R01
+    sprite: {fileID: 21300000, guid: c8c7926a8462e7f4b870037a5c7a5c91, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.09815951
+      y: 0.020920502
+      width: 0.8220859
+      height: 0.14644352
+  - actorId: M01
+    assetId: M01_R02
+    sprite: {fileID: 21300000, guid: 5355c3fa80c70a1438cfc40b14f3d8f1, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.09815951
+      y: 0.020920502
+      width: 0.8220859
+      height: 0.14644352
+  - actorId: M01
+    assetId: M01_TRAY
+    sprite: {fileID: 21300000, guid: 364024b8be4750446a1ddb90da6bd7c5, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.09815951
+      y: 0.020920502
+      width: 0.8220859
+      height: 0.14644352
+  - actorId: M02
+    assetId: M02_R02
+    sprite: {fileID: 21300000, guid: 822fe163f95f2e342a700a545729e475, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.07236842
+      y: 0.021186441
+      width: 0.875
+      height: 0.1440678
+  - actorId: M02
+    assetId: M02_TRAY
+    sprite: {fileID: 21300000, guid: 21ea6022c1057b5409e0f1f4450c269e, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.07236842
+      y: 0.021186441
+      width: 0.875
+      height: 0.1440678
+  - actorId: M04
+    assetId: M04_R01
+    sprite: {fileID: 21300000, guid: e2e31b7a255123e4f8452ce73feafddf, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.052980132
+      y: 0.016806724
+      width: 0.8874172
+      height: 0.14705883
+  - actorId: M04
+    assetId: M04_TRAY
+    sprite: {fileID: 21300000, guid: b860e022c4eee2947aa798a991e64ab8, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.052980132
+      y: 0.016806724
+      width: 0.8874172
+      height: 0.14705883
+  - actorId: M05
+    assetId: M05_R01
+    sprite: {fileID: 21300000, guid: d905d656913bee94e9a2223c35120c2c, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.12777779
+      y: 0.020920502
+      width: 0.74444443
+      height: 0.14225942
+  - actorId: M05
+    assetId: M05_TRAY
+    sprite: {fileID: 21300000, guid: b6db7cd7fc022334886724df65040e4c, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.12777779
+      y: 0.020920502
+      width: 0.74444443
+      height: 0.14225942
+  - actorId: M08
+    assetId: M08_R01
+    sprite: {fileID: 21300000, guid: 2d81d9f63fb85e8408aab3233a2885e6, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.070512824
+      y: 0.016806724
+      width: 0.8525641
+      height: 0.14705883
+  - actorId: M08
+    assetId: M08_TRAY
+    sprite: {fileID: 21300000, guid: 8d033a9f21bcd5044a8106c896eec9e0, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.070512824
+      y: 0.016806724
+      width: 0.8525641
+      height: 0.14705883
+  - actorId: M09
+    assetId: M09_R01
+    sprite: {fileID: 21300000, guid: fcd135614d72ee845952aac38a1cca0e, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.065789476
+      y: 0.016877636
+      width: 0.8815789
+      height: 0.14767933
+  - actorId: M09
+    assetId: M09_TRAY
+    sprite: {fileID: 21300000, guid: 1bbf12e8e54aaef49bbce98999aedfaa, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.065789476
+      y: 0.016877636
+      width: 0.8815789
+      height: 0.14767933
+  - actorId: M10
+    assetId: M10_R01
+    sprite: {fileID: 21300000, guid: 4203bde2ae4a94f4da6955841f0e6c05, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.103658535
+      y: 0.016736401
+      width: 0.8109756
+      height: 0.14644352
+  - actorId: M10
+    assetId: M10_TRAY
+    sprite: {fileID: 21300000, guid: f5c84df398d4fc6498c3dea175f5eb59, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.103658535
+      y: 0.016736401
+      width: 0.8109756
+      height: 0.14644352
+  - actorId: M11
+    assetId: M11_TRAY
+    sprite: {fileID: 21300000, guid: a21f29ef36dfe644385741061fe13ca9, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.09090909
+      y: 0.017094018
+      width: 0.8121212
+      height: 0.14957266
+  - actorId: M12
+    assetId: M12_TRAY
+    sprite: {fileID: 21300000, guid: 4d72418c82fd0cc48ad2eb70d38d2b23, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.12571429
+      y: 0.016260162
+      width: 0.7657143
+      height: 0.14227642
+  - actorId: M13
+    assetId: M13_R01
+    sprite: {fileID: 21300000, guid: 23c3979805c56fc4581252c30ad4dabc, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.05263158
+      y: 0.021459227
+      width: 0.8815789
+      height: 0.14592275
+  - actorId: M13
+    assetId: M13_TRAY
+    sprite: {fileID: 21300000, guid: 5408f4cbe3898c54798f59a6405e395c, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.05263158
+      y: 0.021459227
+      width: 0.8815789
+      height: 0.14592275
+  - actorId: M14
+    assetId: M14_R01
+    sprite: {fileID: 21300000, guid: 67b24e73ce45b8441934631ed93463ae, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.06451613
+      y: 0.020920502
+      width: 0.86451614
+      height: 0.14225942
+  - actorId: M14
+    assetId: M14_TRAY
+    sprite: {fileID: 21300000, guid: a198fd5e4a7ce41419dec53793b68283, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.06451613
+      y: 0.020920502
+      width: 0.86451614
+      height: 0.14225942

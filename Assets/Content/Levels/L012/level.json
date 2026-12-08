@@ -1,0 +1,383 @@
+{
+  "schemaVersion": "drama-level-runtime-2.3",
+  "level": {
+    "id": "L012",
+    "number": 12,
+    "version": "1.0",
+    "dramaHook": "Someone peed on {M02}'s brand-new princess bed. Who did it?"
+  },
+  "scene": {
+    "backgroundAssetId": "BG01",
+    "coordinateSpace": {
+      "width": 1080,
+      "height": 1610,
+      "anchor": "CENTER_CENTER"
+    },
+    "staticAssets": [
+      {
+        "assetId": "OBJ01",
+        "type": "OBJECT"
+      },
+      {
+        "assetId": "OBJ02",
+        "type": "OBJECT"
+      },
+      {
+        "assetId": "OBJ03",
+        "type": "OBJECT"
+      },
+      {
+        "assetId": "OBJ04",
+        "type": "OBJECT"
+      },
+      {
+        "assetId": "OBJ05",
+        "type": "OBJECT"
+      },
+      {
+        "assetId": "OBJ06",
+        "type": "OBJECT"
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "M01",
+      "type": "MOVABLE",
+      "namePool": "NEUTRAL",
+      "correctPosition": {
+        "x": 226.232,
+        "y": 214.864
+      },
+      "assets": {
+        "initial": "M01_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06",
+            "M07",
+            "M08"
+          ],
+          "steps": [
+            {
+              "assetId": "M01_R01",
+              "duration": 0.5
+            },
+            {
+              "assetId": "M01_R02",
+              "duration": 1.1
+            }
+          ],
+          "endAssetId": "M01_R02"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "type": "MOVABLE",
+      "namePool": "NEUTRAL",
+      "correctPosition": {
+        "x": 226.232,
+        "y": 365.837
+      },
+      "assets": {
+        "initial": "M02_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M02"
+          ],
+          "steps": [
+            {
+              "assetId": "M02_R04",
+              "duration": 1
+            }
+          ],
+          "endAssetId": "M02_R04"
+        },
+        {
+          "whenPlaced": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06",
+            "M07",
+            "M08"
+          ],
+          "steps": [
+            {
+              "assetId": "M02_R01",
+              "duration": 0.6
+            },
+            {
+              "assetId": "M02_R02",
+              "duration": 1.2
+            }
+          ],
+          "endAssetId": "M02_BASE"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "type": "MOVABLE",
+      "namePool": "NEUTRAL",
+      "correctPosition": {
+        "x": 169.844,
+        "y": 1077.047
+      },
+      "assets": {
+        "initial": "M03_BASE"
+      }
+    },
+    {
+      "id": "M04",
+      "type": "MOVABLE",
+      "namePool": "NEUTRAL",
+      "correctPosition": {
+        "x": 224.413,
+        "y": 518.629
+      },
+      "assets": {
+        "initial": "M04_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M02",
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "M04_R01",
+              "duration": 0.9
+            },
+            {
+              "assetId": "M04_R02",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M04_R02"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "type": "MOVABLE",
+      "namePool": "NEUTRAL",
+      "correctPosition": {
+        "x": 935.621,
+        "y": 1089.78
+      },
+      "assets": {
+        "initial": "M05_BASE"
+      }
+    },
+    {
+      "id": "M06",
+      "type": "MOVABLE",
+      "namePool": "NEUTRAL",
+      "correctPosition": {
+        "x": 528.177,
+        "y": 1095.236
+      },
+      "assets": {
+        "initial": "M06_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M05",
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "M06_R01",
+              "duration": 0.5
+            },
+            {
+              "assetId": "M06_R02",
+              "duration": 1
+            }
+          ],
+          "endAssetId": "M06_R02"
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "type": "MOVABLE",
+      "namePool": "NEUTRAL",
+      "correctPosition": {
+        "x": 529.996,
+        "y": 349.466
+      },
+      "assets": {
+        "initial": "M07_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M07"
+          ],
+          "steps": [
+            {
+              "assetId": "M07_R01",
+              "duration": 0.6
+            },
+            {
+              "assetId": "M07_R02",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M07_BASE"
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "type": "MOVABLE",
+      "namePool": "NEUTRAL",
+      "correctPosition": {
+        "x": 861.044,
+        "y": 449.509
+      },
+      "assets": {
+        "initial": "M08_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06",
+            "M07",
+            "M08"
+          ],
+          "steps": [
+            {
+              "assetId": "M08_R01",
+              "duration": 0.5
+            },
+            {
+              "assetId": "M08_R02",
+              "duration": 1.2
+            }
+          ],
+          "endAssetId": "M08_R02"
+        }
+      ]
+    }
+  ],
+  "clues": [
+    {
+      "id": "CL01",
+      "parentId": null,
+      "text": "{M01} and the sock thief spent all morning hissing at each other from the top and bottom levels of the cat tree.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M01",
+        "M04"
+      ]
+    },
+    {
+      "id": "CL02",
+      "parentId": null,
+      "text": "Poor {M02} picked the worst spot for a nap, right between those two troublemakers.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M02"
+      ]
+    },
+    {
+      "id": "CL03",
+      "parentId": null,
+      "text": "{M06} took one look at the messy litter tray and refused to set a paw inside it.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M06"
+      ]
+    },
+    {
+      "id": "CL04",
+      "parentId": null,
+      "text": "The puppy with wet paws kept bothering {M06} from the spot immediately to her left.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M03",
+        "M06"
+      ]
+    },
+    {
+      "id": "CL02.1",
+      "parentId": "CL02",
+      "text": "The sock thief keeps glaring up at the one he hates.",
+      "startState": "LOCKED",
+      "completeWhenPlaced": [
+        "M01",
+        "M04"
+      ]
+    },
+    {
+      "id": "CL04.1.1",
+      "parentId": "CL04.1",
+      "text": "The striped-tailed troublemaker kicked litter toward {M06} from her right.",
+      "startState": "LOCKED",
+      "completeWhenPlaced": [
+        "M05"
+      ]
+    },
+    {
+      "id": "CL05",
+      "parentId": null,
+      "text": "The two little gray ones kept to the other side of the room.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M05",
+        "M08"
+      ]
+    },
+    {
+      "id": "CL04.1",
+      "parentId": "CL04",
+      "text": "The little dog enjoyed watching the cat-tree drama ,and couldn't stop wagging his tail.",
+      "startState": "LOCKED",
+      "completeWhenPlaced": [
+        "M07"
+      ]
+    }
+  ],
+  "dramaReveal": {
+    "text": "{M08} acting innocent was the one who peed on {M02}'s bed!",
+    "parentClueId": null,
+    "revealWhenPlaced": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08"
+    ]
+  },
+  "ending": {
+    "imageAssetId": "ENDING01",
+    "endingText": "Caught pink-pawed on the princess bed!",
+    "cta": "BUSTED!!"
+  }
+}

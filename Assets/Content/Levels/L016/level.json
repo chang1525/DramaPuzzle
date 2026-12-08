@@ -1,0 +1,326 @@
+{
+  "schemaVersion": "drama-level-runtime-2.3",
+  "level": {
+    "id": "L016",
+    "number": 16,
+    "version": "0.2-design-test",
+    "dramaHook": "Who poisoned the party host?"
+  },
+  "scene": {
+    "backgroundAssetId": "BG01",
+    "coordinateSpace": {
+      "width": 1080,
+      "height": 1610,
+      "anchor": "CENTER_CENTER"
+    },
+    "staticAssets": [
+      {
+        "assetId": "FG01",
+        "type": "FOREGROUND"
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "M01",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 195,
+        "y": 1230
+      },
+      "assets": {
+        "initial": "M01_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "M01_R01",
+              "duration": 0.65
+            }
+          ],
+          "endAssetId": "M01_R01"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 265.642,
+        "y": 582.567
+      },
+      "assets": {
+        "initial": "M02_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M02",
+            "M05"
+          ],
+          "steps": [
+            {
+              "assetId": "M02_R01",
+              "duration": 0.65
+            }
+          ],
+          "endAssetId": "M02_R01"
+        },
+        {
+          "whenPlaced": [
+            "M07"
+          ],
+          "steps": [
+            {
+              "assetId": "M02_R02",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M02_R02"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 897,
+        "y": 1305
+      },
+      "assets": {
+        "initial": "M03_TRAY"
+      }
+    },
+    {
+      "id": "M04",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 430,
+        "y": 1230
+      },
+      "assets": {
+        "initial": "M04_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "M04_R01",
+              "duration": 0.65
+            }
+          ],
+          "endAssetId": "M04_R01"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 497.558,
+        "y": 579.536
+      },
+      "assets": {
+        "initial": "M05_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M02",
+            "M05"
+          ],
+          "steps": [
+            {
+              "assetId": "M05_R01",
+              "duration": 0.65
+            }
+          ],
+          "endAssetId": "M05_R01"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 930,
+        "y": 645
+      },
+      "assets": {
+        "initial": "M06_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "M06_R01",
+              "duration": 0.65
+            }
+          ],
+          "endAssetId": "M06_R01"
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 588.505,
+        "y": 978.193
+      },
+      "assets": {
+        "initial": "M07_TRAY"
+      }
+    },
+    {
+      "id": "F02",
+      "type": "FIXED",
+      "namePool": "FEMALE",
+      "position": {
+        "x": 809.811,
+        "y": 929.687
+      },
+      "assets": {
+        "initial": "F02_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06"
+          ],
+          "steps": [
+            {
+              "assetId": "F02_R01",
+              "duration": 0.65
+            }
+          ],
+          "endAssetId": "F02_R01"
+        }
+      ]
+    }
+  ],
+  "clues": [
+    {
+      "id": "CL01",
+      "parentId": null,
+      "text": "Someone was secretly in love with {M07} and absolutely hated {M02}.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M06"
+      ]
+    },
+    {
+      "id": "CL02",
+      "parentId": null,
+      "text": "Even during the chaos, the guest with cat-ear headphones stayed by the pizza.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M03"
+      ]
+    },
+    {
+      "id": "CL03",
+      "parentId": null,
+      "text": "A man in blue followed a girl with a silver phone to the photo wall.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M02",
+        "M05"
+      ]
+    },
+    {
+      "id": "CL04",
+      "parentId": null,
+      "text": "{M01} and {M04} were standing at the water bar.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M01",
+        "M04"
+      ]
+    },
+    {
+      "id": "CL04.1",
+      "parentId": "CL04",
+      "text": "{M04} saw a man with a star pin put something in {M02}'s drink, then head toward the exit.",
+      "startState": "LOCKED",
+      "completeWhenPlaced": [
+        "M06"
+      ]
+    },
+    {
+      "id": "CL05",
+      "parentId": null,
+      "text": "{M04} stood closer to the pizza than {M01}.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M03",
+        "M04"
+      ]
+    },
+    {
+      "id": "CL06",
+      "parentId": null,
+      "text": "The man left his drink behind and stood closer to the DJ speaker.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M02"
+      ]
+    },
+    {
+      "id": "CL07",
+      "parentId": null,
+      "text": "{M02}'s girlfriend wore a dress that matched his blue suit. Now she's lying beside the spilled drink.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M07"
+      ]
+    }
+  ],
+  "dramaReveal": {
+    "text": "The poison was meant for {M02}, not {M07}! {M06} slipped it into the abandoned glass and {M07} drank it by mistake.",
+    "parentClueId": null,
+    "revealWhenPlaced": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07"
+    ]
+  },
+  "ending": {
+    "imageAssetId": "ENDING01",
+    "endingText": "He tried to poison her boyfriend... and killed his own crush.",
+    "cta": "EXPOSE HIM"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "drama-level-runtime-2.3",
+  "level": {
+    "id": "L001",
+    "number": 1,
+    "version": "1.1",
+    "dramaHook": "{F02} is being criticized for stealing the charity donations."
+  },
+  "scene": {
+    "backgroundAssetId": "BG01",
+    "coordinateSpace": {
+      "width": 1080,
+      "height": 1610,
+      "anchor": "CENTER_CENTER"
+    }
+  },
+  "characters": [
+    {
+      "id": "M01",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 290,
+        "y": 875
+      },
+      "assets": {
+        "initial": "M01_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01"
+          ],
+          "steps": [
+            {
+              "assetId": "M01_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M01_R01"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 888.632,
+        "y": 1057.512
+      },
+      "assets": {
+        "initial": "M02_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M02"
+          ],
+          "steps": [
+            {
+              "assetId": "M02_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M02_R01"
+        }
+      ]
+    },
+    {
+      "id": "F01",
+      "type": "FIXED",
+      "namePool": "FEMALE",
+      "position": {
+        "x": 450,
+        "y": 470
+      },
+      "assets": {
+        "initial": "F01_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01"
+          ],
+          "steps": [
+            {
+              "assetId": "F01_R01",
+              "duration": 0.65
+            }
+          ],
+          "endAssetId": "F01_R01"
+        },
+        {
+          "whenPlaced": [
+            "M02"
+          ],
+          "steps": [
+            {
+              "assetId": "F01_R02",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "F01_R02"
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "type": "FIXED",
+      "namePool": "FEMALE",
+      "position": {
+        "x": 724.926,
+        "y": 1054.481
+      },
+      "assets": {
+        "initial": "F02_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M02"
+          ],
+          "steps": [
+            {
+              "assetId": "F02_R01",
+              "duration": 0.7
+            }
+          ],
+          "endAssetId": "F02_R01"
+        }
+      ]
+    }
+  ],
+  "clues": [
+    {
+      "id": "CL01",
+      "parentId": null,
+      "text": "{M01} was filming {F01}'s speech beside the camera tripod.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M01"
+      ]
+    },
+    {
+      "id": "CL02",
+      "parentId": null,
+      "text": "{M02} stood next to {F02} by the donation box.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M02"
+      ]
+    }
+  ],
+  "dramaReveal": {
+    "text": "{M02} stole the donations and let {F02} take the blame.",
+    "parentClueId": null,
+    "revealWhenPlaced": [
+      "M02"
+    ]
+  },
+  "ending": {
+    "imageAssetId": "ENDING01",
+    "endingText": "{M02} is the real thief. {F02} is still taking the blame.",
+    "cta": "EXPOSE HER"
+  }
+}

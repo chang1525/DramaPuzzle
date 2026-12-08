@@ -1,0 +1,7 @@
+﻿{
+    "name": "DramaPuzzle.Game",
+    "rootNamespace": "DramaPuzzle.Game",
+    "references": ["DramaPuzzle.Core", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem", "FMODUnity", "UnityEngine.Advertisements"],
+    "autoReferenced": true,
+    "noEngineReferences": false
+}

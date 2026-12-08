@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b563d9c6f9fa664c883ee4dabf1058d, type: 3}
+  m_Name: GameplayArt
+  m_EditorClassIdentifier: DramaPuzzle.Game::DramaPuzzle.Game.UI.Kit.GameplayArt
+  heartFull: {fileID: 21300000, guid: 65b1bb0ad63b6c544bd7cf5ed5f60f13, type: 3}
+  heartEmpty: {fileID: 21300000, guid: 3e8036e2521cd144784f76f94c4624de, type: 3}
+  iconHome: {fileID: 21300000, guid: f13382ff8a6dd6644969a1bb3113edda, type: 3}
+  iconNoteHint: {fileID: 21300000, guid: 390b74a1ccbf8b44c849c60668e57012, type: 3}
+  iconRevealHint: {fileID: 21300000, guid: e1fd792446d3c81468778e9b54259e6f, type: 3}
+  buttonAds: {fileID: 21300000, guid: cb54d13a8cb52924b8c642a9af6a9c20, type: 3}
+  adsTile: {fileID: 21300000, guid: 6293f0d1882d46e3b07fd4959b0336a0, type: 3}
+  adsSign: {fileID: 21300000, guid: 7754f25b7650474b8b46eefeecb2b5fb, type: 3}
+  adsLabel: {fileID: 21300000, guid: 89191ba978644a1387baf17a42e8b37f, type: 3}
+  tutorialHand: {fileID: 21300000, guid: f8d6fa4d27ebcbe4eb102b5da34f9d1a, type: 3}
+  tailPink: {fileID: 21300000, guid: a2a677ff2544ef943b8053786f05a253, type: 3}
+  tailWhite: {fileID: 21300000, guid: 68def33a5590a94418a9e411e95a2393, type: 3}
+  tailLilac: {fileID: 21300000, guid: 1206da08bac31e1429bb9ac06d27ecf5, type: 3}
+  iconCheck: {fileID: 21300000, guid: 02fd395f65ccdd44fb3a000ddf233b85, type: 3}
+  iconLock: {fileID: 21300000, guid: ed0ef1d8a95c461e933571162c1f3a41, type: 3}
+  noteThread: {fileID: 21300000, guid: 9a7aa3e00ae54e80815bf6595c552555, type: 3}
+  cardBackground: {fileID: 21300000, guid: 18f51ff404f017e428799a1a49a99f52, type: 3}
+  slotMystery: {fileID: 21300000, guid: 48207943f8d6bdd479a3914b59e52982, type: 3}
+  avatarGirl: {fileID: 21300000, guid: bb0877bd521ae86418a4f7ed419bef27, type: 3}
+  iconVerified: {fileID: 21300000, guid: f25dc15c4640a23459b6c689c7fc6050, type: 3}
+  iconLike: {fileID: 21300000, guid: 2c60df91593e5cd46bc3d14f179d7b6e, type: 3}
+  iconLiked: {fileID: 21300000, guid: 89c896e4f0336a045a8178293f1d9db0, type: 3}
+  iconComment: {fileID: 21300000, guid: 6d7f92107c40bd544b18ec4e78a2c8fe, type: 3}
+  iconShare: {fileID: 21300000, guid: 3bf914b0c5d9e5e43b207216df9096a2, type: 3}
+  videoAdTilted: {fileID: 21300000, guid: 54205ea8d8ef4904182a7301b88b35b8, type: 3}
+  badgeX2: {fileID: 21300000, guid: 488b6501205b03f4b81208098b6bf568, type: 3}
+  decoOmg: {fileID: 21300000, guid: c779dd0c5f6618641ac8961d5d183c08, type: 3}
+  iconClose: {fileID: 21300000, guid: 38cf060f53789254891abb57a87ab561, type: 3}
+  brokenHeart: {fileID: 21300000, guid: 4cc16619fa84f514c9f50a302d5085fc, type: 3}
+  iconHeartSmall: {fileID: 21300000, guid: dd42978938a0bab439c68ea1a0ffd246, type: 3}
+  iconVideoAd: {fileID: 21300000, guid: 987c5bcd22df317428107eb02a96e85b, type: 3}
+  coinFace: {fileID: 21300000, guid: 2d43022f13ef3cc47abe24475bdc031a, type: 3}
+  hudCoin: {fileID: 21300000, guid: cf37a03840a64a843bdc3bbac195d7ec, type: 3}
+  hudBubble: {fileID: 21300000, guid: 446ffca0e9920db4a89ce50bc43de8be, type: 3}
+  hudHeart: {fileID: 21300000, guid: 3a4d4cfc94475d946b9049604b950c34, type: 3}
+  hudAdd: {fileID: 21300000, guid: 46b7d8ffba11d754a9a2f39e0a8b2b01, type: 3}
+  brokenHalfLeft: {fileID: 21300000, guid: 819e898defd9cc146bfd3e4c87880df5, type: 3}
+  brokenHalfRight: {fileID: 21300000, guid: 67683d6f73dadc245b21d53ffc3aa218, type: 3}
+  brokenHalfLeftRed: {fileID: 21300000, guid: 9ecb1e62a50d7d4468e5ec9e3c134e11, type: 3}
+  brokenHalfRightRed: {fileID: 21300000, guid: b234df8bb60adfb4bad1bea541abc21b, type: 3}
+  quitBubble: {fileID: 21300000, guid: 70e76c73cbbe22d4c853237ae6dc34ed, type: 3}
+  quitHalfLeft: {fileID: 21300000, guid: 5dfd2c516cc2ca24db982c9e2dedbed4, type: 3}
+  quitHalfRight: {fileID: 21300000, guid: 7164b26e68dee784f8760b57d763a9ba, type: 3}
+  motionSpec: {fileID: 4900000, guid: 99c1aeb69e0714545b00a3238caf85e3, type: 3}
+  sadFaces:
+  - {fileID: 21300000, guid: 03e633f05db42544e9ac5d57285986c8, type: 3}
+  - {fileID: 21300000, guid: 088d800c8817ff442a12342d9d958263, type: 3}
+  - {fileID: 21300000, guid: 60a0399cfc93047428210415c584d491, type: 3}
+  fxHearts:
+  - {fileID: 21300000, guid: c514bdf07c2a5eb4895b429f1cf16e06, type: 3}
+  - {fileID: 21300000, guid: b8a938afb4a2d394f91eb77973548309, type: 3}
+  - {fileID: 21300000, guid: 4b13c33ea7768db43b97d975ac8e0e60, type: 3}
+  - {fileID: 21300000, guid: 88a688fb257dafc4dbbef745171d41e1, type: 3}
+  - {fileID: 21300000, guid: 80af3c937ccbd9d47b7a967ecaee2692, type: 3}
+  - {fileID: 21300000, guid: ae95aa7519043e742aa3e5978c2beb8f, type: 3}

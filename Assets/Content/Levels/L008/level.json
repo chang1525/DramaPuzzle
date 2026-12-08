@@ -1,0 +1,284 @@
+{
+  "schemaVersion": "drama-level-runtime-2.3",
+  "level": {
+    "id": "L008",
+    "number": 8,
+    "version": "1.0",
+    "dramaHook": "Find the culprit who cut the rope to clear the prop worker’s name"
+  },
+  "scene": {
+    "backgroundAssetId": "BG01",
+    "coordinateSpace": {
+      "width": 1080,
+      "height": 1610,
+      "anchor": "CENTER_CENTER"
+    }
+  },
+  "characters": [
+    {
+      "id": "M01",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 546.063,
+        "y": 177.089
+      },
+      "assets": {
+        "initial": "M01_TRAY"
+      }
+    },
+    {
+      "id": "M02",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 164.084,
+        "y": 1266.954
+      },
+      "assets": {
+        "initial": "M02_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M02"
+          ],
+          "steps": [
+            {
+              "assetId": "M02_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M02_R01"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 312.632,
+        "y": 1283.628
+      },
+      "assets": {
+        "initial": "M03_TRAY"
+      }
+    },
+    {
+      "id": "M04",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 455.116,
+        "y": 1266.954
+      },
+      "assets": {
+        "initial": "M04_TRAY"
+      }
+    },
+    {
+      "id": "M05",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 687.032,
+        "y": 1244.217
+      },
+      "assets": {
+        "initial": "M05_TRAY"
+      }
+    },
+    {
+      "id": "M06",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 887.116,
+        "y": 1244.217
+      },
+      "assets": {
+        "initial": "M06_TRAY"
+      }
+    },
+    {
+      "id": "M07",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 358.105,
+        "y": 774.317
+      },
+      "assets": {
+        "initial": "M07_TRAY"
+      }
+    },
+    {
+      "id": "M08",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 561.221,
+        "y": 794.022
+      },
+      "assets": {
+        "initial": "M08_TRAY"
+      }
+    },
+    {
+      "id": "M09",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 759.79,
+        "y": 784.927
+      },
+      "assets": {
+        "initial": "M09_TRAY"
+      }
+    },
+    {
+      "id": "F01",
+      "type": "FIXED",
+      "namePool": "MALE",
+      "position": {
+        "x": 711.284,
+        "y": 469.64
+      },
+      "assets": {
+        "initial": "F01_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M02"
+          ],
+          "steps": [
+            {
+              "assetId": "F01_R01",
+              "duration": 0.5
+            },
+            {
+              "assetId": "F01_R02",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "F01_R02"
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "type": "FIXED",
+      "namePool": "MALE",
+      "position": {
+        "x": 533.937,
+        "y": 525.725
+      },
+      "assets": {
+        "initial": "F02_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M02"
+          ],
+          "steps": [
+            {
+              "assetId": "F02_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "F02_R01"
+        }
+      ]
+    }
+  ],
+  "clues": [
+    {
+      "id": "CL01",
+      "parentId": null,
+      "text": "{M01} collapsed right beside the green screen, directly in the line of sight of the terrified witness {F02}.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M01"
+      ]
+    },
+    {
+      "id": "CL02",
+      "parentId": null,
+      "text": "{M07}, {M08}, and {M09} often work together.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M09"
+      ]
+    },
+    {
+      "id": "CL03",
+      "parentId": null,
+      "text": "{M08} is recording the entire scene, while {M07} handles the lighting.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M07",
+        "M08"
+      ]
+    },
+    {
+      "id": "CL04",
+      "parentId": null,
+      "text": "{M05} and {M06} belong to the makeup crew; {M05} is holding a brush while standing next to the vanity table.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M05",
+        "M06"
+      ]
+    },
+    {
+      "id": "CL05",
+      "parentId": null,
+      "text": "The makeup artist with the brush is complaining about {M04} is sleeping on the chairs nearby.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M04"
+      ]
+    },
+    {
+      "id": "CL06",
+      "parentId": null,
+      "text": "Before dozing off, {M04} saw {M03} calling someone on his phone.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M03"
+      ]
+    },
+    {
+      "id": "CL07",
+      "parentId": null,
+      "text": "{M01} and {M02} auditioned for the female lead role in the movie.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M02"
+      ]
+    }
+  ],
+  "dramaReveal": {
+    "text": "{M02} deliberately harmed {M01} to steal the role, how manipulative!",
+    "parentClueId": null,
+    "revealWhenPlaced": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09"
+    ]
+  },
+  "ending": {
+    "imageAssetId": "ENDING01",
+    "endingText": "Cut! The real villain is fired!",
+    "cta": "KICK HER OUT"
+  }
+}

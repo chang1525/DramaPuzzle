@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a850d9ac3c1bee141b67501cdc17c627, type: 3}
+  m_Name: SeriesCatalog
+  m_EditorClassIdentifier: DramaPuzzle.Game::DramaPuzzle.Game.Content.LevelCatalog
+  entries:
+  - levelId: L016
+    package: {fileID: 11400000, guid: ec275ecf6f8815e4b817457530c9ba66, type: 2}
+    playable: 1
+    teaser: 
+    shameActorId: M06
+    shameInnocent: 0
+    shameLine: Poisoned the wrong glass.
+  - levelId: L006
+    package: {fileID: 11400000, guid: dcae2d8ffe54be047b0819a6afe95571, type: 2}
+    playable: 1
+    teaser: 
+    shameActorId: M06
+    shameInnocent: 0
+    shameLine: Ate the whole birthday cake.
+  - levelId: L007
+    package: {fileID: 11400000, guid: 8dfba1ab23c8aec49b301623bfd22b97, type: 2}
+    playable: 1
+    teaser: 
+    shameActorId: M01
+    shameInnocent: 0
+    shameLine: Embezzled the company funds.
+  - levelId: L015
+    package: {fileID: 11400000, guid: 38651435556f26b4894cceddd3aabf79, type: 2}
+    playable: 1
+    teaser: 
+    shameActorId: M06
+    shameInnocent: 0
+    shameLine: Abducted the wrong guy.
+  - levelId: L008
+    package: {fileID: 11400000, guid: f5a4e5dfe89175c4fb6404f72efd7a87, type: 2}
+    playable: 1
+    teaser: 
+    shameActorId: M02
+    shameInnocent: 0
+    shameLine: Hurt a co-star to steal the role.
+  - levelId: L012
+    package: {fileID: 11400000, guid: 96ec1bd12d882d74ead250e26c046d58, type: 2}
+    playable: 1
+    teaser: 
+    shameActorId: M08
+    shameInnocent: 0
+    shameLine: Peed on the princess bed.
+  - levelId: L011
+    package: {fileID: 11400000, guid: ec5328d656f08f34aa1910523e578b4e, type: 2}
+    playable: 1
+    teaser: 
+    shameActorId: M04
+    shameInnocent: 0
+    shameLine: Flirted with an ex at the wedding.
+  - levelId: L014
+    package: {fileID: 11400000, guid: 04694abbfc563234796bf83bc4cad7d5, type: 2}
+    playable: 1
+    teaser: 
+    shameActorId: M14
+    shameInnocent: 0
+    shameLine: Took the money and looked away.

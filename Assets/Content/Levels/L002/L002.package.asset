@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a09f25dc8d512944580483653fe645e8, type: 3}
+  m_Name: L002.package
+  m_EditorClassIdentifier: DramaPuzzle.Game::DramaPuzzle.Game.Content.LevelPackage
+  levelId: L002
+  difficulty: 0
+  difficultyKnown: 1
+  levelJson: {fileID: 4900000, guid: 13ca5d4cb7105c44c86714c0b3818e3e, type: 3}
+  layoutJson: {fileID: 4900000, guid: f3137865b1f7d134fb497bd402539b38, type: 3}
+  background: {fileID: 21300000, guid: 736543658aec6074296c68b7b2a33292, type: 3}
+  ending: {fileID: 21300000, guid: 827bb388a024e2b43b0ea1a8a78ce8ac, type: 3}
+  sprites:
+  - actorId: M01
+    assetId: M01_TRAY
+    sprite: {fileID: 21300000, guid: 9964f13019a61ca4eabc6d549fc7810e, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.08588957
+      y: 0.022727273
+      width: 0.81595093
+      height: 0.15454546
+  - actorId: M02
+    assetId: M02_R01
+    sprite: {fileID: 21300000, guid: e10a4bfe0f9ec6943b9ca81a8a6b322b, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.094339624
+      y: 0.020833334
+      width: 0.836478
+      height: 0.14166667
+  - actorId: M02
+    assetId: M02_TRAY
+    sprite: {fileID: 21300000, guid: fef1c277dafa9d64587c1fb37444bb52, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.094339624
+      y: 0.020833334
+      width: 0.836478
+      height: 0.14166667
+  - actorId: M03
+    assetId: M03_TRAY
+    sprite: {fileID: 21300000, guid: 9bc8eabc1ca5cb04b8c56f8cc2ff623c, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.03821656
+      y: 0.015267176
+      width: 0.84713376
+      height: 0.13358779
+  - actorId: M04
+    assetId: M04_R01
+    sprite: {fileID: 21300000, guid: de38fee279d3ecf4c80f02527c7b312d, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.11111111
+      y: 0.017021276
+      width: 0.7777778
+      height: 0.14893617
+  - actorId: M04
+    assetId: M04_TRAY
+    sprite: {fileID: 21300000, guid: c0d77005bdf24474bb2ed8b3b3d75472, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.11111111
+      y: 0.017021276
+      width: 0.7777778
+      height: 0.14893617
+  - actorId: F01
+    assetId: F01_BASE
+    sprite: {fileID: 21300000, guid: ccfb4fd1f8db07a449eed3217ae5c297, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.038709678
+      y: 0.021097047
+      width: 0.86451614
+      height: 0.14345992
+  - actorId: F01
+    assetId: F01_R01
+    sprite: {fileID: 21300000, guid: ad17705ab0dcd2441ba912881c8f7a21, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.038709678
+      y: 0.021097047
+      width: 0.86451614
+      height: 0.14345992
+  - actorId: F02
+    assetId: F02_BASE
+    sprite: {fileID: 21300000, guid: de52580cddddf674a9c4d717ec4a416b, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.07594936
+      y: 0.02202643
+      width: 0.84177214
+      height: 0.14977974
+  - actorId: F02
+    assetId: F02_R01
+    sprite: {fileID: 21300000, guid: fede4a87cf3c46e459dc89d45eddf888, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.07594936
+      y: 0.02202643
+      width: 0.84177214
+      height: 0.14977974
+  - actorId: F03
+    assetId: F03_BASE
+    sprite: {fileID: 21300000, guid: 84d2306fafcf1624b97b83eb450bd5c3, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.13414635
+      y: 0.020325202
+      width: 0.8109756
+      height: 0.13821138
+  - actorId: F03
+    assetId: F03_R01
+    sprite: {fileID: 21300000, guid: 1149e173356c90b40a939a445d6fb7ee, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.13414635
+      y: 0.020325202
+      width: 0.8109756
+      height: 0.13821138
+  - actorId: F03
+    assetId: F03_R02
+    sprite: {fileID: 21300000, guid: 1089b7aacb914874fb7f74c5e400f537, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.13414635
+      y: 0.020325202
+      width: 0.8109756
+      height: 0.13821138

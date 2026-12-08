@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a09f25dc8d512944580483653fe645e8, type: 3}
+  m_Name: L001.package
+  m_EditorClassIdentifier: DramaPuzzle.Game::DramaPuzzle.Game.Content.LevelPackage
+  levelId: L001
+  difficulty: 0
+  difficultyKnown: 1
+  levelJson: {fileID: 4900000, guid: 13f9d377bb213134fb63b5c3c7d94989, type: 3}
+  layoutJson: {fileID: 4900000, guid: ef1f0cc1545de9c4a9b10efbbf00a60b, type: 3}
+  background: {fileID: 21300000, guid: abe4c801ea85c8b4887ba034104d88e3, type: 3}
+  ending: {fileID: 21300000, guid: 5c8899b51eca783418a6d7a73398823e, type: 3}
+  sprites:
+  - actorId: M01
+    assetId: M01_R01
+    sprite: {fileID: 21300000, guid: 85cf7d33419c79a498483c801c0170bb, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.06451613
+      y: 0.01724138
+      width: 0.86451614
+      height: 0.15086207
+  - actorId: M01
+    assetId: M01_TRAY
+    sprite: {fileID: 21300000, guid: 3595239c7b2ef554dafa9321602d5ff0, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.06451613
+      y: 0.01724138
+      width: 0.86451614
+      height: 0.15086207
+  - actorId: M02
+    assetId: M02_R01
+    sprite: {fileID: 21300000, guid: a07fee65dc19b6d4792a66b4c39b4945, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.10909091
+      y: 0.01724138
+      width: 0.8060606
+      height: 0.15086207
+  - actorId: M02
+    assetId: M02_TRAY
+    sprite: {fileID: 21300000, guid: c26b3b8246d99bc4ab529253d00011dd, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.10909091
+      y: 0.01724138
+      width: 0.8060606
+      height: 0.15086207
+  - actorId: F01
+    assetId: F01_BASE
+    sprite: {fileID: 21300000, guid: bfc4994e708091c468ae4d9c21829b77, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.09815951
+      y: 0.020920502
+      width: 0.8220859
+      height: 0.14644352
+  - actorId: F01
+    assetId: F01_R01
+    sprite: {fileID: 21300000, guid: d0c85172aa4e815468671cff6716d180, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.09876543
+      y: 0.016949153
+      width: 0.82098764
+      height: 0.14830509
+  - actorId: F01
+    assetId: F01_R02
+    sprite: {fileID: 21300000, guid: 7cd0bf85ec43d7f4d963863cfaefa6f1, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.099378884
+      y: 0.021186441
+      width: 0.82608694
+      height: 0.1440678
+  - actorId: F02
+    assetId: F02_BASE
+    sprite: {fileID: 21300000, guid: 3fcebe04cd66b50499f96946dbda0651, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.07692308
+      y: 0.02202643
+      width: 0.8525641
+      height: 0.14977974
+  - actorId: F02
+    assetId: F02_R01
+    sprite: {fileID: 21300000, guid: 64343c216e136414f8a646a2330974b6, type: 3}
+    nameplate:
+      serializedVersion: 2
+      x: 0.07692308
+      y: 0.02202643
+      width: 0.8525641
+      height: 0.14977974

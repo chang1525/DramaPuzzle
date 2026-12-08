@@ -1,0 +1,236 @@
+{
+  "schemaVersion": "drama-level-runtime-2.3",
+  "level": {
+    "id": "L002",
+    "number": 2,
+    "version": "1.0",
+    "dramaHook": "A fake ghost prank at a midnight laundromat takes a strange turn."
+  },
+  "scene": {
+    "backgroundAssetId": "BG01",
+    "coordinateSpace": {
+      "width": 1080,
+      "height": 1610,
+      "anchor": "CENTER_CENTER"
+    }
+  },
+  "characters": [
+    {
+      "id": "M01",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 770,
+        "y": 1090
+      },
+      "assets": {
+        "initial": "M01_TRAY"
+      }
+    },
+    {
+      "id": "M02",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 433,
+        "y": 1350
+      },
+      "assets": {
+        "initial": "M02_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "M02_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M02_R01"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 375,
+        "y": 670
+      },
+      "assets": {
+        "initial": "M03_TRAY"
+      }
+    },
+    {
+      "id": "M04",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 882,
+        "y": 685
+      },
+      "assets": {
+        "initial": "M04_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "M04_R01",
+              "duration": 0.75
+            }
+          ],
+          "endAssetId": "M04_R01"
+        }
+      ]
+    },
+    {
+      "id": "F01",
+      "type": "FIXED",
+      "namePool": "MALE",
+      "position": {
+        "x": 570,
+        "y": 845
+      },
+      "assets": {
+        "initial": "F01_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "F01_R01",
+              "duration": 0.75
+            }
+          ],
+          "endAssetId": "F01_R01"
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "type": "FIXED",
+      "namePool": "MALE",
+      "position": {
+        "x": 173.179,
+        "y": 783.151
+      },
+      "assets": {
+        "initial": "F02_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "F02_R01",
+              "duration": 0.75
+            }
+          ],
+          "endAssetId": "F02_R01"
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "type": "FIXED",
+      "namePool": "FEMALE",
+      "position": {
+        "x": 245,
+        "y": 1350
+      },
+      "assets": {
+        "initial": "F03_BASE"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M01"
+          ],
+          "steps": [
+            {
+              "assetId": "F03_R01",
+              "duration": 0.6
+            },
+            {
+              "assetId": "F03_R02",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "F03_R02"
+        }
+      ]
+    }
+  ],
+  "clues": [
+    {
+      "id": "CL01",
+      "parentId": null,
+      "text": "{F01} planned a fake ghost prank. {F02} was the only one wearing a ghost costume.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M04"
+      ]
+    },
+    {
+      "id": "CL02",
+      "parentId": null,
+      "text": "{F03} was terrified, but {M01} kept the creepy sound effects playing.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M01"
+      ]
+    },
+    {
+      "id": "CL03",
+      "parentId": null,
+      "text": "{M02} promised {F03} she wouldn’t leave her alone.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M02"
+      ]
+    },
+    {
+      "id": "CL04",
+      "parentId": null,
+      "text": "{M03} was counting the night’s earnings when she heard someone scream.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M03"
+      ]
+    },
+    {
+      "id": "CL05",
+      "parentId": null,
+      "text": "The broken washing machine suddenly started spinning. It hadn’t worked in years.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M04"
+      ]
+    }
+  ],
+  "dramaReveal": {
+    "text": "The prank was fake. {M04} is a REAL ghost!",
+    "parentClueId": null,
+    "revealWhenPlaced": [
+      "M04"
+    ]
+  },
+  "ending": {
+    "imageAssetId": "ENDING01",
+    "endingText": "The prank was fake. The ghost was REAL!",
+    "cta": "TELL THEM RUN!"
+  }
+}

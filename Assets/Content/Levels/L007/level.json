@@ -1,0 +1,315 @@
+{
+  "schemaVersion": "drama-level-runtime-2.3",
+  "level": {
+    "id": "L007",
+    "number": 7,
+    "version": "1.0",
+    "dramaHook": "An illegal activity is taking place within the Research Institute."
+  },
+  "scene": {
+    "backgroundAssetId": "BG01",
+    "coordinateSpace": {
+      "width": 1080,
+      "height": 1610,
+      "anchor": "CENTER_CENTER"
+    }
+  },
+  "characters": [
+    {
+      "id": "M01",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 163.376,
+        "y": 327.885
+      },
+      "assets": {
+        "initial": "M01_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M09"
+          ],
+          "steps": [
+            {
+              "assetId": "M01_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M01_R01"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 911.465,
+        "y": 367.44
+      },
+      "assets": {
+        "initial": "M02_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M02"
+          ],
+          "steps": [
+            {
+              "assetId": "M02_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M02_R01"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 911.465,
+        "y": 1210.127
+      },
+      "assets": {
+        "initial": "M03_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M08"
+          ],
+          "steps": [
+            {
+              "assetId": "M03_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M03_R01"
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 149.518,
+        "y": 1266.282
+      },
+      "assets": {
+        "initial": "M04_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "M04_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M04_R01"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 149.618,
+        "y": 830.058
+      },
+      "assets": {
+        "initial": "M05_TRAY"
+      }
+    },
+    {
+      "id": "M06",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 456.181,
+        "y": 1241.248
+      },
+      "assets": {
+        "initial": "M06_TRAY"
+      }
+    },
+    {
+      "id": "M07",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 452.293,
+        "y": 819.739
+      },
+      "assets": {
+        "initial": "M07_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M04"
+          ],
+          "steps": [
+            {
+              "assetId": "M07_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M07_TRAY"
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "type": "MOVABLE",
+      "namePool": "FEMALE",
+      "correctPosition": {
+        "x": 760.127,
+        "y": 1218.725
+      },
+      "assets": {
+        "initial": "M08_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M03"
+          ],
+          "steps": [
+            {
+              "assetId": "M08_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M08_R01"
+        }
+      ]
+    },
+    {
+      "id": "M09",
+      "type": "MOVABLE",
+      "namePool": "MALE",
+      "correctPosition": {
+        "x": 353.558,
+        "y": 433
+      },
+      "assets": {
+        "initial": "M09_TRAY"
+      },
+      "reactionEvents": [
+        {
+          "whenPlaced": [
+            "M09"
+          ],
+          "steps": [
+            {
+              "assetId": "M09_R01",
+              "duration": 0.6
+            }
+          ],
+          "endAssetId": "M09_R01"
+        }
+      ]
+    }
+  ],
+  "clues": [
+    {
+      "id": "CL01",
+      "parentId": null,
+      "text": "{M02} is ensuring security for the research institute.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M02"
+      ]
+    },
+    {
+      "id": "CL02",
+      "parentId": null,
+      "text": "{M04} is extremely busy.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M04"
+      ]
+    },
+    {
+      "id": "CL03",
+      "parentId": null,
+      "text": "{M06} is drafting a message to a partner.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M06"
+      ]
+    },
+    {
+      "id": "CL04",
+      "parentId": null,
+      "text": "{M03} and {M08} are dating with each other.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M03",
+        "M08"
+      ]
+    },
+    {
+      "id": "CL05",
+      "parentId": null,
+      "text": "{M08} hates having sunlight shine on her.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M08"
+      ]
+    },
+    {
+      "id": "CL06",
+      "parentId": null,
+      "text": "{M07} really dislikes sitting next to {M04}.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M04",
+        "M07"
+      ]
+    },
+    {
+      "id": "CL07",
+      "parentId": null,
+      "text": "{M05} is about to finish work.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M05"
+      ]
+    },
+    {
+      "id": "CL08",
+      "parentId": null,
+      "text": "{M01}'s workspace is located in the corner of the accounting room.",
+      "startState": "ACTIVE",
+      "completeWhenPlaced": [
+        "M01",
+        "M09"
+      ]
+    }
+  ],
+  "dramaReveal": {
+    "text": "The Director colluded with the accountant to embezzle funds.",
+    "parentClueId": null,
+    "revealWhenPlaced": [
+      "M01",
+      "M09"
+    ]
+  },
+  "ending": {
+    "imageAssetId": "ENDING01",
+    "endingText": "A condemnable action !!!",
+    "cta": "CALL THEM OUT"
+  }
+}
